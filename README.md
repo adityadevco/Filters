@@ -30,7 +30,7 @@ An augmented reality project that generates an interactive portal in the camera 
 Clone the repository:
 
 ```bash
-git clone https://github.com/mishu006/Filters.git
+git clone https://github.com/adityadevco/Filters.git
 cd Filters
 ```
 
